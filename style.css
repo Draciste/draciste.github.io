@@ -71,6 +71,11 @@ a:focus-visible {
 .comic {
   display: block;
   width: min(100%, 34rem);
-  height: auto;
   margin: 2.5rem auto 0;
+}
+
+.comic img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
