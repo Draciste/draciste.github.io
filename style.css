@@ -52,6 +52,22 @@ li + li {
   margin-top: 0.3rem;
 }
 
+.project-links {
+  margin: 0.3rem 0 0;
+  padding: 0 0 0 1ch;
+  border: 0;
+}
+
+.project-links li {
+  display: flex;
+  gap: 1ch;
+}
+
+.project-links span {
+  flex: none;
+  color: #81aa90;
+}
+
 a {
   color: #91e9b3;
   text-underline-offset: 0.23em;
