@@ -52,6 +52,10 @@ li + li {
   margin-top: 0.3rem;
 }
 
+.friend-intro {
+  margin-top: 1.65rem;
+}
+
 .project-links {
   margin: 0.3rem 0 0;
   padding: 0 0 0 1ch;
